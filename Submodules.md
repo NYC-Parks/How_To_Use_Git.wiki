@@ -89,7 +89,7 @@ from IPM_Shared_Code_public.Python.geo_functions import read_geosql
 ## A very nice feature
 Once you've successfully imported your function into your code you can get information about it without leaving your jupyter notebook (or your script). If you are in jupyter, just type 
 ```
-read_mssql
+read_geosql
 ```
 in a cell and press
 ```
