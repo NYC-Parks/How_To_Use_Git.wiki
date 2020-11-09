@@ -1,1 +1,2 @@
-PLEASE FILL THIS IN @jtistron and @geodan87
+## Remove the History of a File or Folder
+git filter-branch -f --index-filter 'git rm -r --cached --ignore-unmatch Folder/File.type' HEAD
