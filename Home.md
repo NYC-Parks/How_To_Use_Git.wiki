@@ -1,4 +1,4 @@
-## Things mask in repositories
+## Things to mask in repositories
 - Passwords
 - Usernames
 - Server Names
