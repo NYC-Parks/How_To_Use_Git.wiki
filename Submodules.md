@@ -2,7 +2,7 @@
 
 ## [Some background on submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) 
 
-## Example:  The [IPM_Shared_Code_public](https://github.com/NYCParks-data/IPM_Shared_Code_public) repo is added as a submodule in many of IPM's projects. Setting it up as a submodule allows us to update it in one place and have those changes propagate to all parent projects.
+# Example:  The [IPM_Shared_Code_public](https://github.com/NYCParks-data/IPM_Shared_Code_public) repo is added as a submodule in many of IPM's projects. Setting it up as a submodule allows us to update it in one place and have those changes propagate to all parent projects.
 
 To start, it's good practice to clone the submodule repo as its own local project:
 Go to Projects/ and clone as usual (as its own separate project):
