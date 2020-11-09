@@ -1,4 +1,4 @@
-# How to use submodules in your project:
+# This page serves as a reference for common commands used when submodules are added to any project. IPM_Shared_Code_public is used as an example.
 
 ## [Some background on submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) 
 
