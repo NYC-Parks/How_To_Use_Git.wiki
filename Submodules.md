@@ -4,7 +4,7 @@
 
 This repo is added as a submodule in many of IPM's projects. Setting it up this way allows us to update code shared by multiple repos in one place and have those changes propagate to all parent projects.
 
-If you would like to contribute to IPM's shared code, please make changes within this repo and pull/push from/to [this remote](https://github.com/NYCParks-data/IPM_Shared_Code_public). To start, clone the repo as its own local project (**outside of any parent repo that will use IPM_Shared_Code_public as a submodule**):
+If you would like to contribute to IPM's shared code, please make changes within this repo and pull/push from/to [this remote](https://github.com/NYCParks-data/IPM_Shared_Code_public). To start, clone the repo as its own local project **outside of any parent repo that will use IPM_Shared_Code_public as a submodule**:
 ```
 git clone git@github.com:NYCParks-data/IPM_Shared_Code_public.git
 ```
