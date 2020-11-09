@@ -8,7 +8,7 @@ If you would like to contribute to IPM's shared code, please make changes within
 ```
 git clone git@github.com:NYCParks-data/IPM_Shared_Code_public.git
 ```
-Please remember to **create a new branch** while testing your changes. When you feel confident that your code is stable you can first merge the master branch into your own branch. If all goes well and all conflicts are resolved you can then merge your branch into master.
+Please remember to **create a new branch** while testing your changes. When you feel confident that your code is stable you can first merge the master branch into your own branch. If all goes well and all conflicts are resolved you can then merge your branch into master. We will use pull requests for changes made by members outside of IPM.
 
 ## How to add IPM_Shared_Code_public as a submodule to your project:
 
