@@ -2,27 +2,41 @@
 
 ## [Some background on submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) 
 
-### Example:  The [IPM_Shared_Code_public](https://github.com/NYCParks-data/IPM_Shared_Code_public) repo is added as a submodule in many of IPM's projects. Setting it up as a submodule allows us to update it in one place and have those changes propagate to all parent projects.
+### Example: [IPM_Shared_Code_public](https://github.com/NYCParks-data/IPM_Shared_Code_public) 
 
-To start, it's good practice to clone the submodule repo as its own local project:
-Go to Projects/ and clone as usual (as its own separate project):
+This repo is added as a submodule in many of IPM's projects. Setting it up this way allows us to update it in one place and have those changes propagate to all parent projects.
+
+If you would like to contribute to IPM's shared code, please make changes within this repo and pull/push from/to [this remote](https://github.com/NYCParks-data/IPM_Shared_Code_public). To start, clone the repo as its own local project (**outside of any parent repo that will use IPM_Shared_Code_public as a submodule**):
 ```
 git clone git@github.com:NYCParks-data/IPM_Shared_Code_public.git
 ```
-If you would like to contribute to our shared code, please make changes within this repo and pull/push from/to this remote. Please remember to **create a new branch** while testing your changes. When you feel confident that your code is stable you can first merge the master branch into your own branch. If all goes well and all conflicts are resolved you can then merge your branch into master.
+Please remember to **create a new branch** while testing your changes. When you feel confident that your code is stable you can first merge the master branch into your own branch. If all goes well and all conflicts are resolved you can then merge your branch into master.
 
-## Step 2: Add IPM_Shared_Code as a submodule to your project
+## How to add IPM_Shared_Code_public as a submodule to your project:
+
 Go to the parent folder of your project:
 ```
 cd /c/Projects/Your_Project
 ```
-and add IPM_Shared_Code as a submodule:
+Add IPM_Shared_Code_public as a submodule:
 ```
-git submodule add git@github.com:NYC-Parks/IPM_Shared_Code.git
+git submodule add git@github.com:NYCParks-data/IPM_Shared_Code_public.git
 ```
 Commit this change:
 ```
-git commit -am 'added IPM_Shared_Code module'
+git commit -am 'added IPM_Shared_Code_public as a submodule'
+```
+
+Once a submodule has been successfully added to your parent project, you will want to keep track of all updates.
+## How to update the local version of your submodule within any parent project:
+
+Inside the **parent project folder**:
+```
+cd Projects/Your_Project
+```
+update your submodule:
+```
+git submodule update --remote IPM_Shared_Code_public
 ```
 
 ## Step 3: Import functions into your code 
@@ -38,17 +52,7 @@ Notice the structure of the IPM_Shared_Code repo and how it reflected int he imp
 
 Also notice there is an (empty) '\_\_init\_\_.py' file at each level of IPM_Shared_Code.  These are special files that tell python to treat these directories as packages. Don't worry too much about them, just take note that if you create other folders and subfolders you will need to create these files there too.
 
-# Once submodule has been successfully added, you willl want to keep track of all udpates:
-## Update your local version (pulling in upstream changes)
 
-Inside the **parent project folder**:
-```
-cd Projects/Your_Project
-```
-update your submodule:
-```
-git submodule update --remote IPM_Shared_Code
-```
 Note that **you might need to launch a new instance (from a new anaconda prompt)** to see any upstream changes take effect.
 
 # Cloning repos that already have submodules: 
