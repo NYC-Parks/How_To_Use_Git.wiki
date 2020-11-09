@@ -1,14 +1,15 @@
-# How to use IPM_Shared_Code in your project:
+# How to use submodules in your project:
 
-## Step 0: Read about [Git Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) 
-I will try to summarize the important steps/points here, but to have an overview and a more detailed explanation of how submodules work, please refer to the link above!
+## [Some background on submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) 
 
-## Step 1:  Clone the IPM_Shared_Code repo
+## Example:  The [IPM_Shared_Code_public](https://github.com/NYCParks-data/IPM_Shared_Code_public) repo is added as a submodule in many of IPM's projects. Setting it up as a submodule allows us to update it in one place and have those changes propagate to all parent projects.
+
+To start, it's good practice to clone the submodule repo as its own local project:
 Go to Projects/ and clone as usual (as its own separate project):
 ```
-git clone git@github.com:NYC-Parks/IPM_Shared_Code.git
+git clone git@github.com:NYCParks-data/IPM_Shared_Code_public.git
 ```
-If you would like to contribute to our shared code, it is best (to avoid confusion as we get started with this) to make changes here. Please remember to **create a new branch** while testing your changes. When you feel confident that your code is stable you can first merge the master branch into your own branch. If all goes well and all conflicts are resolved you can then merge your branch into master (in that order).
+If you would like to contribute to our shared code, please make changes within this repo and pull/push from/to this remote. Please remember to **create a new branch** while testing your changes. When you feel confident that your code is stable you can first merge the master branch into your own branch. If all goes well and all conflicts are resolved you can then merge your branch into master.
 
 ## Step 2: Add IPM_Shared_Code as a submodule to your project
 Go to the parent folder of your project:
