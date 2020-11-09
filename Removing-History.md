@@ -1,3 +1,6 @@
+
+git filter-branch --force --index-filter \ "git rm --cached --ignore-unmatch develop" \--prune-empty --tag-name-filter cat -- --all
+
 ## Remove the History of a File or Folder
 Search the history for the folder and or file and remove each piece of history:
 
