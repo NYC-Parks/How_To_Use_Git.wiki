@@ -75,7 +75,7 @@ rm -rf .git/modules/<path_to_submodule>
 ```
 
 ## How to import functions from code within the submodule into code within your parent project: 
-Now that you have IPM_Shared_Code_public as a submodule inside your project repo, you can simply import the functions in its '*.py' files into your code. 
+Now that you have IPM_Shared_Code_public as a submodule inside your project repo, you can simply import the functions in its '*.py' files into your code. For example:
 
 ```
 import sys
