@@ -24,6 +24,7 @@ Commit this change:
 ```
 git commit -am 'added IPM_Shared_Code_public as a submodule'
 ```
+Notice, that after adding a submodule to your repo you now have a file called .gitmodules (in the top level of the parent directory) that stores all the submodule information. A repository can have multiple submodules and the information for each is stored in this single file.
 
 Once a submodule has been successfully added to your parent project, you will want to keep track of all updates.
 ## How to update the local version of your submodule within any parent project:
