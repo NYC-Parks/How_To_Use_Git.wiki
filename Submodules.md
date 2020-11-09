@@ -37,44 +37,54 @@ update your submodule:
 git submodule update --remote IPM_Shared_Code_public
 ```
 
-## Step 3: Import functions into your code 
-Now that you have IPM_Shared_Code as a submodule inside your project repo, you can simply import the functions in its '*.py' files into your code. 
+## How to clone repos that already have submodules: 
 
-The module now exists as a 'sister' folder to develop/, deliver/, and your other working directories.  In order to be able to actually use the functions within IPM_Shared_Code we need to redirect our import statement to the parent directory. Here's an example:
+**You will need the `--recursive` tag:**
 ```
-import sys
-sys.path.append('..') ## <-- THIS IS THE PART THAT TELLS IT TO LOOK IN THE PARENT DIRECTORY
-from IPM_Shared_Code.Python.geo_functions import read_geosql
-```
-Notice the structure of the IPM_Shared_Code repo and how it reflected int he import statement above.  Currently there is a Python/ folder (we can add e.g., an R/ folder next to it) and within Python/ there is a file called 'geo_functions.py'.  You can open it in your favorite editor to get a sense of its structure but basically it is a collection of functions and their dependencies (currently, just 'read_mssql'). We can add other '.py' files that will contain other functions and import them in the same way.
-
-Also notice there is an (empty) '\_\_init\_\_.py' file at each level of IPM_Shared_Code.  These are special files that tell python to treat these directories as packages. Don't worry too much about them, just take note that if you create other folders and subfolders you will need to create these files there too.
-
-
-Note that **you might need to launch a new instance (from a new anaconda prompt)** to see any upstream changes take effect.
-
-# Cloning repos that already have submodules: 
-## If you clone a repo with a submodule, you will need the `--recursive` tag:
-```
-git clone git@github.com:NYC-Parks/POPtoolPROD.git --recursive
+git clone git@github.com:NYCParks-data/<some_repo_w_submodule.git> --recursive
 ```
 
-## If you've already cloned the repo with a submodule but forgot the `--recursive` tag you can fetch the submodule after the fact with:
+If you've already cloned the repo with a submodule but **forgot the `--recursive` tag** you can fetch the submodule after the fact with:
 ```
  git submodule update --init
 ```
-## If that didn't work, you may need to update git:
+If that didn't work, you may need to update git:
 ```
 git update-git-for-windows
 ```
-# Removing a submodule:
-## Steps to remove a submodule from a repo:
+## How to repoint a submodule to a new remote url:
+
+Edit the .gitmodule file to have the correct url, e.g.:
+```
+[submodule "IPM_Shared_Code_public"]
+        path = IPM_Shared_Code_public
+        url = git@github.com:NYCParks-data/IPM_Shared_Code_public.git
+```
+Activate this change by running:
+```
+ git submodule sync --recursive
+```
+
+## How to remove a submodule:
+Follow these steps:
 ```
 git submodule deinit <path_to_submodule>
 git rm <path_to_submodule>
 git commit-m "Removed submodule "
 rm -rf .git/modules/<path_to_submodule>
 ```
+
+## How to import functions from code within the submodule into code within your parent project: 
+Now that you have IPM_Shared_Code_public as a submodule inside your project repo, you can simply import the functions in its '*.py' files into your code. 
+
+```
+import sys
+sys.path.append('..') ## <-- THIS IS THE PART THAT TELLS IT TO LOOK IN THE PARENT DIRECTORY
+from IPM_Shared_Code_public.Python.geo_functions import read_geosql
+```
+
+
+
 
 ## A very nice feature
 Once you've successfully imported your function into your code you can get information about it without leaving your jupyter notebook (or your script). If you are in jupyter, just type 
