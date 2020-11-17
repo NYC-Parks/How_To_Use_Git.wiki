@@ -2,7 +2,9 @@
 Add all your changes
 `git add .` 
 
-or just those for specific files
+OR 
+
+just those for specific files
 `git add FILE.TYPE`
 
 ### Pull the remote repository so you get the updated files
@@ -14,7 +16,9 @@ or just those for specific files
 Add all your changes
 `git add .` 
 
-or just those for specific files
+OR
+
+just those for specific files
 `git add FILE.TYPE`
 
 ### Commit the local changes that you've stashed
