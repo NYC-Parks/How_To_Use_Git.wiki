@@ -1,18 +1,26 @@
 ### Stash your local changes
-`git add .` or `git add specific_filenames.extension`
+Add all your changes
+`git add .` 
+
+or just those for specific files
+`git add FILE.TYPE`
 
 ### Pull the remote repository so you get the updated files
-`git pull origin main` or `git pull origin your_branch_name`
+`git pull origin main` or `git pull origin YOUR_BRANCH_NAME`
 
 ### Do you work.
 
 ### Stash your local changes
-`git add .` or `git add specific_filenames.extension`
+Add all your changes
+`git add .` 
+
+or just those for specific files
+`git add FILE.TYPE`
 
 ### Commit the local changes that you've stashed
 `git commit -m "Whatever you want your message to say."`
 
 ### Push your local changes to the remote repository
-`git push origin main` or `git push origin your_branch_name`
+`git push origin main` or `git push origin YOUR_BRANCH_NAME`
 
 ### Repeat
