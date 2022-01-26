@@ -1,28 +1,28 @@
 ## [Some background on submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) 
 
-### Example: [IPM_Shared_Code_public](https://github.com/NYCParks-data/IPM_Shared_Code_public) 
+### Example: [IPM_Shared_Code](https://github.com/NYC-Parks/IPM_Shared_Code) 
 
 This repo is added as a submodule in many of IPM's projects. Setting it up this way allows us to update code shared by multiple repos in one place and have those changes propagate to all parent projects.
 
-If you would like to contribute to IPM's shared code, please make changes within this repo and pull/push from/to [this remote](https://github.com/NYCParks-data/IPM_Shared_Code_public). To start, clone the repo as its own local project **outside of any parent repo that will use IPM_Shared_Code_public as a submodule**:
+If you would like to contribute to IPM's shared code, please make changes within this repo and pull/push from/to [this remote](https://github.com/NYC-Parks/IPM_Shared_Code). To start, clone the repo as its own local project **outside of any parent repo that will use IPM_Shared_Code as a submodule**:
 ```
-git clone git@github.com:NYCParks-data/IPM_Shared_Code_public.git
+git clone git@github.com:NYC-Parks/IPM_Shared_Code.git
 ```
 Please remember to **create a new branch** while testing your changes. When you feel confident that your code is stable you can first merge the master branch into your own branch. If all goes well and all conflicts are resolved you can then merge your branch into master. We will use pull requests for changes made by members outside of IPM.
 
-## How to add IPM_Shared_Code_public as a submodule to your project:
+## How to add IPM_Shared_Code as a submodule to your project:
 
 Go to the parent folder of your project:
 ```
 cd /c/Projects/Your_Project
 ```
-Add IPM_Shared_Code_public as a submodule:
+Add IPM_Shared_Code as a submodule:
 ```
-git submodule add git@github.com:NYCParks-data/IPM_Shared_Code_public.git
+git submodule add git@github.com:NYC-Parks/IPM_Shared_Code.git
 ```
 Commit this change:
 ```
-git commit -am 'added IPM_Shared_Code_public as a submodule'
+git commit -am 'added IPM_Shared_Code as a submodule'
 ```
 Notice, that after adding a submodule to your repo you now have a file called .gitmodules (in the top level of the parent directory) that stores all the submodule information. A repository can have multiple submodules and the information for each is stored in this single file.
 
@@ -35,14 +35,14 @@ cd Projects/Your_Project
 ```
 update your submodule:
 ```
-git submodule update --remote IPM_Shared_Code_public
+git submodule update --remote IPM_Shared_Code
 ```
 
 ## How to clone repos that already have submodules: 
 
 **You will need the `--recursive` tag:**
 ```
-git clone git@github.com:NYCParks-data/<some_repo_w_submodule.git> --recursive
+git clone git@github.com:NYC-Parks/<some_repo_w_submodule.git> --recursive
 ```
 
 If you've already cloned the repo with a submodule but **forgot the `--recursive` tag** you can fetch the submodule after the fact with:
@@ -57,9 +57,9 @@ git update-git-for-windows
 
 Edit the .gitmodule file to have the correct url, e.g.:
 ```
-[submodule "IPM_Shared_Code_public"]
-        path = IPM_Shared_Code_public
-        url = git@github.com:NYCParks-data/IPM_Shared_Code_public.git
+[submodule "IPM_Shared_Code"]
+        path = IPM_Shared_Code
+        url = git@github.com:NYC-Parks/IPM_Shared_Code.git
 ```
 Activate this change by running:
 ```
@@ -81,7 +81,7 @@ Now that you have IPM_Shared_Code_public as a submodule inside your project repo
 ```
 import sys
 sys.path.append('..') ## <-- THIS IS THE PART THAT TELLS IT TO LOOK IN THE PARENT DIRECTORY
-from IPM_Shared_Code_public.Python.geo_functions import read_geosql
+from IPM_Shared_Code.Python.geo_functions import read_geosql
 ```
 
 
