@@ -22,7 +22,7 @@ git submodule add git@github.com:NYC-Parks/IPM_Shared_Code.git
 ```
 Commit this change:
 ```
-git commit -am 'added IPM_Shared_Code as a submodule'
+git commit -m 'added IPM_Shared_Code as a submodule'
 ```
 Notice, that after adding a submodule to your repo you now have a file called .gitmodules (in the top level of the parent directory) that stores all the submodule information. A repository can have multiple submodules and the information for each is stored in this single file.
 
