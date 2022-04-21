@@ -1,4 +1,4 @@
-# Commnads to modify last commit
+# Commands to modify last commit
 
 ## Change author of last commit
 As the author, do:
