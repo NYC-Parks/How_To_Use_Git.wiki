@@ -44,7 +44,7 @@ Inside the **parent project folder**:
 ```
 cd Projects/Your_Project
 ```
-update your submodule:
+update your submodule to latest commit in remote parent project:
 ```
 git submodule update --remote --recursive
 ```
@@ -55,7 +55,7 @@ Inside the **parent project folder**:
 ```
 cd Projects/Your_Project
 ```
-update your submodule:
+pull latest changes to parent project including the submodule (this will point to the latest submodule commit in parent project):
 ```
 git pull --recurse-submodule
 ```
