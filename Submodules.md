@@ -38,6 +38,30 @@ update your submodule:
 git submodule update --remote IPM_Shared_Code
 ```
 
+## How to update the local version of your submodule within any parent project *to use the latest commit on the default branch of the parent project*:
+
+Inside the **parent project folder**:
+```
+cd Projects/Your_Project
+```
+update your submodule:
+```
+git submodule update --remote --recursive
+```
+
+## How to update the local version of your submodule within any parent project *to use the latest commit on the default branch of the parent project AND ALSO PULL CHANGES TO THE PARENT PROJECT*:
+
+Inside the **parent project folder**:
+```
+cd Projects/Your_Project
+```
+update your submodule:
+```
+git pull --recurse-submodule
+```
+
+For more details see [this stackoverflow question](https://stackoverflow.com/questions/75104243/git-submodule-update-remote-vs-git-pull-recurse-submodule-vs-git-submod)
+
 ## How to clone repos that already have submodules: 
 
 **You will need the `--recursive` tag:**
